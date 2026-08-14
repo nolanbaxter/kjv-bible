@@ -49,27 +49,32 @@ Words spoken by Jesus, set in red in red-letter editions.
 > fulfil all righteousness.`}` Then he suffered him.
 
 Present in 8 books: Matthew, Mark, Luke, John, Acts, 1 Corinthians, 2 Corinthians, Revelation.
+2,029 verses contain red-letter text.
 
-**A red-letter span can stay open across verse boundaries.** The `{` appears where Jesus starts
-speaking and the matching `}` where he stops — intervening verses carry no braces at all, even
-though every word in them is red letter. In John 3, the span opens at verse 5 and does not close
-until verse 8; verses 6 and 7 are unmarked. So a verse's color is not decidable from that verse
-alone — carry the open/closed state as you walk a chapter in order:
+**Spans are per verse — every verse is self-contained.** A span never crosses a verse boundary.
+When a saying continues past the end of a verse, the span closes at the end of that verse and
+reopens at the start of the next. So a verse's coloring is fully decidable from that verse alone,
+with no state carried in from anything before it:
 
 ```js
 let red = false;
-for (const text of Object.values(book.chapters['3'])) {
-  for (const ch of text) {
-    if (ch === '{') { red = true; continue; }
-    if (ch === '}') { red = false; continue; }
-    emit(ch, red);
-  }
+for (const ch of book.chapters['3']['6']) {
+  if (ch === '{') { red = true; continue; }
+  if (ch === '}') { red = false; continue; }
+  emit(ch, red);
 }
 ```
 
-Two guarantees that keep this simple: spans never nest, and no span crosses a chapter boundary.
-Every chapter begins closed, so you can render any chapter standalone without scanning what came
-before it. Corpus-wide the braces balance exactly — 645 open, 645 close.
+That means you can render, search, cache, or serve any single verse in isolation and get the
+right colors — no need to re-walk the chapter from verse 1.
+
+Three guarantees keep this simple: spans never nest, every verse begins closed, and every verse
+ends closed. Corpus-wide the braces balance exactly — 2,037 open, 2,037 close — and they balance
+within every individual verse too.
+
+A span carries no information about where one continuous saying begins or ends. Consecutive
+red-letter verses may be one unbroken discourse or several separate sayings; the markup does not
+distinguish them.
 
 ## License
 
