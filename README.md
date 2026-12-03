@@ -79,3 +79,6 @@ distinguish them.
 ## License
 
 The KJV text is in the public domain in the United States.
+
+The markup and JSON formatting in this repository are dedicated to the public domain under
+[CC0 1.0](LICENSE). Use them for anything, including commercial apps. No attribution required.
