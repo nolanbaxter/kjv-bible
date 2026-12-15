@@ -107,9 +107,9 @@ These come from `scripts/validate.js`.
 | Books | 66 |
 | Chapters | 1,189 |
 | Verses | 31,102 |
-| Verses with red letter | 2,029 |
-| Red-letter spans | 2,037 |
-| Red-letter passages | 634 |
+| Verses with red letter | 2,031 |
+| Red-letter spans | 2,039 |
+| Red-letter passages | 641 |
 
 ## red_letter_passages.json
 
@@ -133,7 +133,7 @@ I marked the red letter by hand, passage by passage, then split it into per-vers
 
 The Pure Cambridge Edition is the Cambridge text, and printings based on the Oxford text differ from it in a few places. For example, Ruth 3:15 says "she went into the city" here and "he went into the city" in Oxford-based printings.
 
-Publishers don't all agree on what should be red, especially in Acts and Revelation. `audit/red-letter.md` lists the spans worth a second look, including some known mistakes that haven't been fixed yet.
+Publishers don't all agree on what should be red, especially in Acts and Revelation. `audit/red-letter.md` lists the spans worth a second look and the mistakes fixed so far.
 
 ## Validation
 
