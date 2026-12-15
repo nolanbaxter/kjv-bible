@@ -1,0 +1,35 @@
+name: Report a mistake
+description: Wrong red letter, italics or wording in a verse
+title: "Mistake in "
+body:
+  - type: input
+    id: verse
+    attributes:
+      label: Verse
+      placeholder: Mark 10:32
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options:
+        - Text is red that should not be
+        - Words of Jesus are not red
+        - Italics
+        - Wording or punctuation
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should it be?
+      description: For red letter, say which words the red should start and end on.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Which Bible did you check it against?
+      description: Publisher and edition if you know it. Editions differ on some red letter.

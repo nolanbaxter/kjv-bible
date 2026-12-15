@@ -147,6 +147,10 @@ Publishers don't all agree on what should be red, especially in Acts and Revelat
 
 You can also check the hashes alone with `sha256sum -c books.sha256`.
 
+## Reporting a mistake
+
+If a verse has the wrong red letter, italics or wording, please [open an issue](https://github.com/nolanbaxter/kjv-bible/issues/new?template=mistake.yml). The form asks for the verse, what it should be, and which Bible you checked it against.
+
 ## License
 
 The KJV text is in the public domain in the United States. The source text is public domain / CC0 according to openbible.com.
