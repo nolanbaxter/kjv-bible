@@ -3,6 +3,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const { ROOT, BOOKS, fileFor, loadVerses } = require('./bible');
+const { buildPassages, applyPassages, serialize } = require('./build-red-letter-passages');
 
 let failures = 0;
 function check(name, problems) {
@@ -74,10 +75,22 @@ check('text matches reference/pce-openbible.txt once { } is removed',
   verses.filter((v) => reference.has(v.ref) && v.text.replace(/[{}]/g, '') !== reference.get(v.ref))
     .flatMap((v) => [`${v.ref}`, `  books:     ${v.text.replace(/[{}]/g, '')}`, `  reference: ${reference.get(v.ref)}`]));
 
+// red_letter_passages.json, checked in both directions.
+const { passages } = buildPassages(verses);
+const stored = read('red_letter_passages.json');
+check('red_letter_passages.json matches a fresh build',
+  stored === serialize(passages) ? [] : ['file is out of date, run scripts/build-red-letter-passages.js']);
+const restored = applyPassages(
+  verses.map((v) => ({ ...v, text: v.text.replace(/[{}]/g, '') })), JSON.parse(stored));
+check('applying the passages to the stripped text reproduces every { }',
+  verses.filter((v) => restored.get(v.ref) !== v.text)
+    .flatMap((v) => [v.ref, `  books:    ${v.text}`, `  restored: ${restored.get(v.ref)}`]));
+
 const total = (ch) => verses.reduce((n, v) => n + v.text.split(ch).length - 1, 0);
 const red = verses.filter((v) => v.text.includes('{'));
 console.log(`\n{ total: ${total('{')}\n} total: ${total('}')}`);
 console.log(`red-letter verses: ${red.length} in ${new Set(red.map((v) => v.book)).size} books`);
+console.log(`red-letter passages: ${passages.length}`);
 
 console.log(failures ? '\nValidation failed.' : '\nAll checks passed.');
 process.exitCode = failures ? 1 : 0;
