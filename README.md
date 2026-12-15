@@ -60,6 +60,7 @@ Red letter appears in Matthew, Mark, Luke, John, Acts, 1 Corinthians, 2 Corinthi
 A span never crosses a verse boundary. If Jesus is still speaking at the end of a verse, the span closes there and a new one opens at the start of the next verse. Spans never nest, and every verse starts and ends outside of one. This means you can color any verse without looking at the verses around it:
 
 ```js
+const book = require('./books/john.json');
 let red = false;
 for (const ch of book.chapters['3']['16']) {
   if (ch === '{') { red = true; continue; }
