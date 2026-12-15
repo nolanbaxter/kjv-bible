@@ -11,8 +11,8 @@ Most hits are correct, for example Jesus quoting people in a parable.
 | 1a. Narration pattern | 33 |
 | 1b. Wider narration pattern, not already in 1a | 24 |
 | 2a. "Lord", "Master", "Rabbi" or "Sir" addressed inside a span | 35 |
-| 2b. Someone else speaks between two passages at most 3 verses apart | 224 |
-| 3. Spans that open or close mid-verse | 637 spans in 629 verses (615 open, 110 close) |
+| 2b. Someone else speaks between two passages at most 3 verses apart | 226 |
+| 3. Spans that open or close mid-verse | 640 spans in 631 verses (617 open, 112 close) |
 | 4. Red-letter verses in Acts | 27 |
 | 4. Red-letter verses in 1 Corinthians | 2 |
 | 4. Red-letter verses in 2 Corinthians | 1 |
@@ -30,6 +30,10 @@ more. The list is kept by hand in the script.
   - Was all red. The whole verse is narration.
 - Mark 10:33: [Saying], {Behold, we go up to Jerusalem; and the Son of man shall be delivered unto the chief priests, and unto the scribes; and they shall condemn him to death, and shall deliver him to the Gentiles:}
   - Red used to start at "[Saying],".
+- Mark 2:14: And as he passed by, he saw Levi the [son] of Alphaeus sitting at the receipt of custom, and said unto him, {Follow me.} And he arose and followed him.
+  - "Follow me" had no red. Some printings leave it out, but the parallels in Matthew 9:9 and Luke 5:27 are red.
+- Luke 8:8: {And other fell on good ground, and sprang up, and bare fruit an hundredfold.} And when he had said these things, he cried, {He that hath ears to hear, let him hear.}
+  - "And when he had said these things, he cried," used to be red.
 - Luke 4:24: And he said, {Verily I say unto you, No prophet is accepted in his own country.}
   - Red used to start at "And he said,".
 - Luke 13:20: And again he said, {Whereunto shall I liken the kingdom of God?}
@@ -288,6 +292,8 @@ Only the unmarked text between the two passages is shown.
 - Matthew 26:32 to Matthew 26:34: Peter answered and said unto him, Though all [men] shall be offended because of thee, [yet] will I never be offended. Jesus said unto him,
 - Matthew 26:34 to Matthew 26:36: Peter said unto him, Though I should die with thee, yet will I not deny thee. Likewise also said all the disciples. Then cometh Jesus with them unto a place called Gethsemane, and saith unto the disciples,
 - Mark 1:38 to Mark 1:41: And he preached in their synagogues throughout all Galilee, and cast out devils. And there came a leper to him, beseeching him, and kneeling down to him, and saying unto him, If thou wilt, thou canst make me clean. And Jesus, moved with compassion, put forth [his] hand, and touched him, and saith unto him,
+- Mark 2:11 to Mark 2:14: And immediately he arose, took up the bed, and went forth before them all; insomuch that they were all amazed, and glorified God, saying, We never saw it on this fashion. And he went forth again by the sea side; and all the multitude resorted unto him, and he taught them. And as he passed by, he saw Levi the [son] of Alphaeus sitting at the receipt of custom, and said unto him,
+- Mark 2:14 to Mark 2:17: And he arose and followed him. And it came to pass, that, as Jesus sat at meat in his house, many publicans and sinners sat also together with Jesus and his disciples: for there were many, and they followed him. And when the scribes and Pharisees saw him eat with publicans and sinners, they said unto his disciples, How is it that he eateth and drinketh with publicans and sinners? When Jesus heard [it], he saith unto them,
 - Mark 2:17 to Mark 2:19: And the disciples of John and of the Pharisees used to fast: and they come and say unto him, Why do the disciples of John and of the Pharisees fast, but thy disciples fast not? And Jesus said unto them,
 - Mark 2:22 to Mark 2:25: And it came to pass, that he went through the corn fields on the sabbath day; and his disciples began, as they went, to pluck the ears of corn. And the Pharisees said unto him, Behold, why do they on the sabbath day that which is not lawful? And he said unto them,
 - Mark 5:34 to Mark 5:36: While he yet spake, there came from the ruler of the synagogue’s [house certain] which said, Thy daughter is dead: why troublest thou the Master any further? As soon as Jesus heard the word that was spoken, he saith unto the ruler of the synagogue,
@@ -611,6 +617,7 @@ Only the unmarked text between the two passages is shown.
 - Mark 2:5 (opens): When Jesus saw their faith, he said unto the sick of the palsy, {Son, thy sins be forgiven thee.}
 - Mark 2:8 (opens): And immediately when Jesus perceived in his spirit that they so reasoned within themselves, he said unto them, {Why reason ye these things in your hearts?}
 - Mark 2:10 (closes): {But that ye may know that the Son of man hath power on earth to forgive sins,} (he saith to the sick of the palsy,)
+- Mark 2:14 (opens and closes): And as he passed by, he saw Levi the [son] of Alphaeus sitting at the receipt of custom, and said unto him, {Follow me.} And he arose and followed him.
 - Mark 2:17 (opens): When Jesus heard [it], he saith unto them, {They that are whole have no need of the physician, but they that are sick: I came not to call the righteous, but sinners to repentance.}
 - Mark 2:19 (opens): And Jesus said unto them, {Can the children of the bridechamber fast, while the bridegroom is with them? as long as they have the bridegroom with them, they cannot fast.}
 - Mark 2:25 (opens): And he said unto them, {Have ye never read what David did, when he had need, and was an hungred, he, and they that were with him?}
@@ -769,6 +776,7 @@ Only the unmarked text between the two passages is shown.
 - Luke 7:44 (opens): And he turned to the woman, and said unto Simon, {Seest thou this woman? I entered into thine house, thou gavest me no water for my feet: but she hath washed my feet with tears, and wiped [them] with the hairs of her head.}
 - Luke 7:48 (opens): And he said unto her, {Thy sins are forgiven.}
 - Luke 7:50 (opens): And he said to the woman, {Thy faith hath saved thee; go in peace.}
+- Luke 8:8 (opens and closes): {And other fell on good ground, and sprang up, and bare fruit an hundredfold.} And when he had said these things, he cried, {He that hath ears to hear, let him hear.}
 - Luke 8:10 (opens): And he said, {Unto you it is given to know the mysteries of the kingdom of God: but to others in parables; that seeing they might not see, and hearing they might not understand.}
 - Luke 8:21 (opens): And he answered and said unto them, {My mother and my brethren are these which hear the word of God, and do it.}
 - Luke 8:22 (opens and closes): Now it came to pass on a certain day, that he went into a ship with his disciples: and he said unto them, {Let us go over unto the other side of the lake.} And they launched forth.

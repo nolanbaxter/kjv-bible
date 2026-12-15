@@ -16,6 +16,8 @@ const FINDINGS = [
   ['Fixed', [
     ['Mark 10:32', 'Was all red. The whole verse is narration.'],
     ['Mark 10:33', 'Red used to start at "[Saying],".'],
+    ['Mark 2:14', '"Follow me" had no red. Some printings leave it out, but the parallels in Matthew 9:9 and Luke 5:27 are red.'],
+    ['Luke 8:8', '"And when he had said these things, he cried," used to be red.'],
     ['Luke 4:24', 'Red used to start at "And he said,".'],
     ['Luke 13:20', 'Red used to start at "And again he said,".'],
     ['Luke 18:31', 'Red used to start at "Then he took".'],
