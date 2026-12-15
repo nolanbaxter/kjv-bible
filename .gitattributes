@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Stored and checked out byte for byte, so the hashes hold on every platform.
+books/** -text
+reference/** -text
