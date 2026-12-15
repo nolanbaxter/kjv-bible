@@ -24,6 +24,7 @@ const FINDINGS = [
     ['Matthew 20:23', 'Had no red.'],
     ['Luke 23:46', 'Had no red.'],
     ['John 4:7', 'Had no red.'],
+    ['John 13:11', '"Ye are not all clean" used to be red. The narrator is repeating what Jesus said in 13:10.'],
   ]],
   ['Judgment calls', [
     ['John 16:17', 'The disciples are quoting Jesus and the quote is red. Same in 16:18. Similar quotes in John 6:41-42, 7:36 and 8:22 are not red.'],

@@ -11,8 +11,8 @@ Most hits are correct, for example Jesus quoting people in a parable.
 | 1a. Narration pattern | 33 |
 | 1b. Wider narration pattern, not already in 1a | 24 |
 | 2a. "Lord", "Master", "Rabbi" or "Sir" addressed inside a span | 35 |
-| 2b. Someone else speaks between two passages at most 3 verses apart | 226 |
-| 3. Spans that open or close mid-verse | 640 spans in 631 verses (617 open, 112 close) |
+| 2b. Someone else speaks between two passages at most 3 verses apart | 227 |
+| 3. Spans that open or close mid-verse | 639 spans in 630 verses (616 open, 112 close) |
 | 4. Red-letter verses in Acts | 27 |
 | 4. Red-letter verses in 1 Corinthians | 2 |
 | 4. Red-letter verses in 2 Corinthians | 1 |
@@ -46,6 +46,8 @@ more. The list is kept by hand in the script.
   - Had no red.
 - John 4:7: There cometh a woman of Samaria to draw water: Jesus saith unto her, {Give me to drink.}
   - Had no red.
+- John 13:11: For he knew who should betray him; therefore said he, Ye are not all clean.
+  - "Ye are not all clean" used to be red. The narrator is repeating what Jesus said in 13:10.
 
 ### Judgment calls
 
@@ -430,6 +432,7 @@ Only the unmarked text between the two passages is shown.
 - John 12:32 to John 12:35: This he said, signifying what death he should die. The people answered him, We have heard out of the law that Christ abideth for ever: and how sayest thou, The Son of man must be lifted up? who is this Son of man? Then Jesus said unto them,
 - John 13:7 to John 13:8: Peter saith unto him, Thou shalt never wash my feet. Jesus answered him,
 - John 13:8 to John 13:10: Simon Peter saith unto him, Lord, not my feet only, but also [my] hands and [my] head. Jesus saith to him,
+- John 13:10 to John 13:12: For he knew who should betray him; therefore said he, Ye are not all clean. So after he had washed their feet, and had taken his garments, and was set down again, he said unto them,
 - John 13:35 to John 13:36: Simon Peter said unto him, Lord, whither goest thou? Jesus answered him,
 - John 13:36 to John 13:38: Peter said unto him, Lord, why cannot I follow thee now? I will lay down my life for thy sake. Jesus answered him,
 - John 14:4 to John 14:6: Thomas saith unto him, Lord, we know not whither thou goest; and how can we know the way? Jesus saith unto him,
@@ -1020,7 +1023,6 @@ Only the unmarked text between the two passages is shown.
 - John 13:7 (opens): Jesus answered and said unto him, {What I do thou knowest not now; but thou shalt know hereafter.}
 - John 13:8 (opens): Peter saith unto him, Thou shalt never wash my feet. Jesus answered him, {If I wash thee not, thou hast no part with me.}
 - John 13:10 (opens): Jesus saith to him, {He that is washed needeth not save to wash [his] feet, but is clean every whit: and ye are clean, but not all.}
-- John 13:11 (opens): For he knew who should betray him; therefore said he, {Ye are not all clean.}
 - John 13:12 (opens): So after he had washed their feet, and had taken his garments, and was set down again, he said unto them, {Know ye what I have done to you?}
 - John 13:21 (opens): When Jesus had thus said, he was troubled in spirit, and testified, and said, {Verily, verily, I say unto you, that one of you shall betray me.}
 - John 13:26 (opens and closes): Jesus answered, {He it is, to whom I shall give a sop, when I have dipped [it].} And when he had dipped the sop, he gave [it] to Judas Iscariot, [the son] of Simon.

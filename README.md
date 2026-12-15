@@ -108,9 +108,9 @@ These come from `scripts/validate.js`.
 | Books | 66 |
 | Chapters | 1,189 |
 | Verses | 31,102 |
-| Verses with red letter | 2,032 |
-| Red-letter spans | 2,041 |
-| Red-letter passages | 643 |
+| Verses with red letter | 2,031 |
+| Red-letter spans | 2,040 |
+| Red-letter passages | 642 |
 
 ## red_letter_passages.json
 
